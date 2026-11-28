@@ -4,7 +4,7 @@
 
 I build and automate delivery platforms: CI/CD pipelines, GitOps on Kubernetes, infrastructure as code and observability.
 
-- 🎓 **Final-year internship at Smartovate (2026):** took an AI agent platform from manual deployments to GitOps on Azure Kubernetes Service. The work covered GitHub Actions CI, Argo CD, Helm, Kustomize, Blue/Green releases of an ML inference service, Key Vault with Workload Identity, and multi-cloud delivery to Amazon EKS.
+- 🎓 **Final-year internship at Smartovate (2026):** took an AI agent platform from manual deployments to GitOps on Azure Kubernetes Service. The work covered GitHub Actions CI, Argo CD, Helm, Kustomize, and Blue/Green releases of an ML inference service. On the company's e-learning platform, I also worked on multi-cloud delivery (AKS and Amazon EKS) and on secrets with Azure Key Vault and Workload Identity.
 - 🏗️ **Orange Tunisie internships (2024, 2025):** built a multi-node OpenStack private cloud on KVM, automated with Ansible, with Prometheus/Grafana alerting. Before that, a high-availability NGINX + MySQL architecture.
 - 🔍 Open to **junior DevOps / Cloud / Platform engineering** roles.
 
